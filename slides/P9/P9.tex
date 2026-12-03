@@ -91,28 +91,28 @@
    \titlepage
 \end{frame}
 
-\section[Agent-based models]{Agent-based models}
-\begin{frame}
-   \frametitle{Agent-based models}
-   \only<1>{
-      \begin{figure}
-         \centering
-         \includegraphics[width = .4\textwidth]{agent_based_models.png}
-         \caption{Galan et al., 2013}
-      \end{figure}
-   }
-   \only<2>{
-      \begin{block}{Agent-based models}
-         Agent-based models are discrete-time computer simulations used to study
-         the interactions between people, things, places, and time. They are
-         stochastic models built from the bottom up meaning individual agents
-         (often people in epidemiology) are assigned certain attributes.
-         \alert{The agents are programmed to behave and interact with other
-         agents and the environment in certain ways.} These interactions produce
-         emergent effects that may differ from effects of individual agents.
-      \end{block}
-   }
-\end{frame}
+%% \section[Agent-based models]{Agent-based models}
+%% \begin{frame}
+%%    \frametitle{Agent-based models}
+%%    \only<1>{
+%%       \begin{figure}
+%%          \centering
+%%          \includegraphics[width = .4\textwidth]{agent_based_models.png}
+%%          \caption{Galan et al., 2013}
+%%       \end{figure}
+%%    }
+%%    \only<2>{
+%%       \begin{block}{Agent-based models}
+%%          Agent-based models are discrete-time computer simulations used to study
+%%          the interactions between people, things, places, and time. They are
+%%          stochastic models built from the bottom up meaning individual agents
+%%          (often people in epidemiology) are assigned certain attributes.
+%%          \alert{The agents are programmed to behave and interact with other
+%%          agents and the environment in certain ways.} These interactions produce
+%%          emergent effects that may differ from effects of individual agents.
+%%       \end{block}
+%%    }
+%% \end{frame}
 
 \section{Acculturation vs Segregation}
 \begin{frame}
@@ -209,6 +209,18 @@
          of 0.00.}
       \end{figure}
    }
+\end{frame}
+
+\begin{frame}
+   \frametitle{Dynamics of a marriage model}
+   The mood of the partner depends on:
+   \begin{itemize}
+      \item their own previous mood;
+      \item the influence of their partner's mood;
+      \item  and some external factors.
+   \end{itemize}
+   $$ W_{t+1} = r_1 \times W_t + I_{HW}(H_t) + a$$
+   $$ H_{t+1} = r_1 \times H_t + I_{WH}(W_t) + a$$
 \end{frame}
 
 \begin{frame}
